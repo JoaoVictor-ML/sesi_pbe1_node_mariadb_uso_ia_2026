@@ -38,6 +38,16 @@ O banco de dados utilizado é o `usos_ia`, composto por duas tabelas principais:
 
 A tabela `usoia` possui uma chave estrangeira (`usuarioId`) que estabelece o relacionamento entre cada registro e seu respectivo usuário.
 
+
+## Diagrama de Classes
+
+### Diagrama DER
+
+![Diagrama DER](./docs/diagramas/mer_der_uso_ia.png)
+
+### Diagrama MER
+![Diagrama MER](./docs/diagramas/mer_der_logico.png)
+
 ### Classificação dos registros
 
 | Campo | Valores ou finalidade |
@@ -98,5 +108,20 @@ backend_usos_ia/
 
 7. Utilize o Postman ou outra ferramenta compatível para testar as rotas da API.
 
-> **Observação:** os comandos pressupõem uma implementação com Express e o driver `mysql2`. A configuração pode variar conforme o código desenvolvido.
+## Prints dos Testes (Thunder Client)
+
+* **Teste da Rota Inicial:**
+  ![Testar Rotas](./docs/testes/teste_inicial.png)
+
+* **Cadastrar Usuário:**
+  ![Cadastrar Usuário](./docs/testes/cadastrar.png)
+
+* **Listar:**
+  ![Listar Usuários](./docs/testes/listar.png)
+
+* **Listar Riscos:**
+  ![Atualizar Usuário](./docs/testes/riscos.png)
+
+* **Testar Login:**
+  ![Testar Login](./docs/testes/testar_login.png)
 
